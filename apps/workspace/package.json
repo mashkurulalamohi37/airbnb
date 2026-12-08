@@ -1,0 +1,26 @@
+{
+  "name": "@xactnest/workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 9000",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --port 9000"
+  },
+  "dependencies": {
+    "@quasar/extras": "^2.1.0",
+    "pinia": "^3.0.4",
+    "quasar": "^2.36.0",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@quasar/vite-plugin": "^2.0.2",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "sass-embedded": "^1.108.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vue-tsc": "^3.4.1"
+  }
+}
